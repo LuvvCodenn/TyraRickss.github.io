@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: transparent;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Courier New', Courier, monospace;
+  user-select: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.compowder-container {
+  position: relative;
+  width: 440px;
+  height: 540px;
+  -webkit-app-region: drag;
+}
+
+.compowder-frame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Green Terminal fitted to the top circular lid */
+.screen-area {
+  position: absolute;
+  top: 48px;
+  left: 95px;
+  width: 250px;
+  height: 200px;
+  background: #08120c;
+  border: 2px solid #204d2e;
+  border-radius: 50% 50% 40% 40%;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 22px 14px 14px 14px;
+  box-shadow: inset 0 0 15px rgba(57, 255, 20, 0.2);
+  -webkit-app-region: no-drag;
+}
+
+.terminal-header {
+  color: #39ff14;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+  text-shadow: 0 0 4px #39ff14;
+}
+
+#editor {
+  width: 100%;
+  height: 115px;
+  background: transparent;
+  border: none;
+  color: #57ff6b;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 11px;
+  line-height: 1.3;
+  resize: none;
+  outline: none;
+  text-shadow: 0 0 3px rgba(57, 255, 20, 0.6);
+}
+
+.terminal-status {
+  color: #39ff14;
+  font-size: 9px;
+  margin-top: auto;
+  letter-spacing: 0.5px;
+}
+
+/* Bottom Deck Buttons */
+.deck-controls {
+  position: absolute;
+  bottom: 115px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  gap: 8px;
+  -webkit-app-region: no-drag;
+}
+
+button {
+  background: #25123d;
+  color: #39ff14;
+  border: 1px solid #6b21a8;
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 10px;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+button:hover {
+  background: #39ff14;
+  color: #1a0826;
+}

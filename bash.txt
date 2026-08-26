@@ -1,0 +1,4 @@
+mkdir compowder-desktop
+sd compowder-desktop
+npm init -y
+npm install electron @notionhq/client dotenv
